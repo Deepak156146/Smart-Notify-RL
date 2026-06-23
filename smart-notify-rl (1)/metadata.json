@@ -1,0 +1,10 @@
+{
+  "name": "Smart Notify RL",
+  "description": "An AI-powered notification manager using Deep Q-Learning (DQN) to optimize user engagement and minimize disturbance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Reinforcement Learning",
+    "Express API",
+    "Real-time Dashboards"
+  ]
+}
